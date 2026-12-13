@@ -31,7 +31,7 @@ const Contact: React.FC = () => {
       rel: "me noopener noreferrer",
     },
     {
-      link: "https://oabk6vpcyt3tfpux.public.blob.vercel-storage.com/S_DINESH_KUMAR_FullStack_Developer_CV_2026_V2.pdf",
+      link: "https://oabk6vpcyt3tfpux.public.blob.vercel-storage.com/S_DINESH_KUMAR_FullStack_Developer_2026.2CV.pdf",
       name: "Download Resume",
       alt: "Resume",
     },
