@@ -24,8 +24,8 @@ const Experience: React.FC = () => {
   const experience = [
     {
       startDate: "Nov 2025",
-      endDate: 'Present',
-      title: 'Backend Developer / Software Engineer Intern',
+      endDate: 'May 2026',
+      title: 'Backend Developer / Software Engineer',
       company: 'Botivate'
     },
     {
