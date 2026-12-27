@@ -22,6 +22,12 @@ const ExperienceItem: React.FC<ExperienceItemProps> = ({ startDate, endDate, tit
 // Server Component - No hooks
 const Experience: React.FC = () => {
   const experience = [
+     {
+      startDate: "June 2026",
+      endDate: 'Present',
+      title: 'FullStack Software Engineer',
+      company: 'FixingDots'
+    },
     {
       startDate: "Nov 2025",
       endDate: 'May 2026',
